@@ -227,9 +227,9 @@ I enjoy designing scalable applications, exploring emerging AI technologies, and
 | Project | Description |
 |----------|-------------|
 | ❤️ **AI Health Monitoring System** | Camera-based Heart Rate, SpO₂ & Cardiac Rhythm Monitoring using FastAPI, TensorFlow, OpenCV, Kotlin & Swift |
+| 🌡 **Air Temperature Prediction** | Smartphone sensor-based temperature estimation using Machine Learning |
 | 🤖 **End-to-End AI Chatbot** | AI chatbot developed using Python, Streamlit, NLP, Pandas & NumPy *(Repository Coming Soon)* |
 | 😷 **Face Mask Detection** | CNN-based Face Mask Detection using TensorFlow & OpenCV |
-| 🌡 **Air Temperature Prediction** | Smartphone sensor-based temperature estimation using Machine Learning |
 | 🌐 **Personal Portfolio** | Modern Portfolio built using Next.js, React & Tailwind CSS |
 | 📄 **Heart Rate Research** | Published research on Mobile rPPG & Cardiac Rhythm Monitoring |
 
@@ -239,7 +239,8 @@ I enjoy designing scalable applications, exploring emerging AI technologies, and
 
 - ❤️ **AI Health Monitoring**
   - 🔗 Repository: https://github.com/santosh96203/Real-Time-Non-Contact-Pulse-Rate-and-SpO2-Monitoring-Using-Mobile-Cameras
-
+- 🌡 **Air Temperature Prediction**
+  - 🔗 Repository: https://github.com/santosh96203/Potential-Application-of-Using-Smartphone-Sensor-for-Estimating-Air-Temperature
 - 😷 **Face Mask Detection**
   - 🔗 Repository: https://github.com/santosh96203/Face-Mask-Detection-Using-CNN
 
