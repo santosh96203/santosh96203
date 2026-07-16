@@ -322,19 +322,6 @@ I enjoy designing scalable applications, exploring emerging AI technologies, and
 </p>
 
 ---
-<!-- ========================================================= -->
-<!--                     CODING ACTIVITY                      -->
-<!-- ========================================================= -->
-
-<h2 align="center">⚡ Coding Activity</h2>
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=santosh96203&theme=tokyo-night&hide_border=true&area=true"/>
-
-</p>
-
----
 
 <!-- ========================================================= -->
 <!--                    CERTIFICATIONS                        -->
