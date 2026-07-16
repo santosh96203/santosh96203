@@ -420,4 +420,3 @@ If you'd like to collaborate, discuss ideas, or connect professionally, I'd be h
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:00D9FF&height=120&section=footer"/>
 
 </div>
----
